@@ -38,7 +38,7 @@
 - **Exact, not approximate.** The repo is a mirror of the live machine. Every night a timer copies the real configs and the real package list back into this repo and pushes them. What you clone is what I'm running today.
 - **One command.** `install.sh` takes a fresh CachyOS install to this desktop: packages, configs, shell plugins, 136 themes, login screen, services, tools.
 - **Hardware-agnostic.** GPU drivers and microcode are not copied from my machine. CachyOS' `chwd` picks the right ones for yours.
-- **Wallpaper is the theme.** Pick a wallpaper and the whole desktop follows it: shell, window borders, terminal, prompt, editor, even the Pokémon that greets you in every new terminal.
+- **Wallpaper is the theme.** Pick a wallpaper and the whole desktop follows it: shell, window borders, terminal, prompt, editor, even the Pokémon that greets you in every new terminal. Only the bars stay put: always a calm neutral grey, whatever the theme.
 - **Offline where it counts.** Speech-to-text runs locally on the GPU, nothing leaves the machine.
 
 ## Features
