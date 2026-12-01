@@ -1,0 +1,13 @@
+{
+  "id": "ioGithubEjuroBlowOffSomeSteam",
+  "name": "Blow off some steam",
+  "description": "Waffenkoffer in der Bar: mit Cartoon-Waffen harmlos einen eingefrorenen Schnappschuss des Desktops zerlegen (DMS-Port von erikrjohansson/blow-off-some-steam)",
+  "version": "1.3.0-dms1",
+  "author": "erikrjohansson (Original), Erik (DMS-Port)",
+  "icon": "sports_esports",
+  "type": "widget",
+  "capabilities": ["dankbar-widget"],
+  "component": "./BlowOffSomeSteamWidget.qml",
+  "requires_dms": ">=1.5.0",
+  "permissions": ["process"]
+}

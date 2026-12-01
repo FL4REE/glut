@@ -1,4 +1,4 @@
--- Erzeugt von theme-switcher, Theme: spectra. Nicht von Hand bearbeiten.
+-- Erzeugt von theme-switcher, Theme: kanso. Nicht von Hand bearbeiten.
 vim.cmd("highlight clear")
 if vim.fn.exists("syntax_on") == 1 then vim.cmd("syntax reset") end
 vim.o.background = "dark"
@@ -6,22 +6,22 @@ vim.g.colors_name = "theme-switcher"
 vim.o.termguicolors = true
 
 local c = {
-  base00 = "#1a1b1e",
-  base01 = "#232529",
-  base02 = "#b2c3ff",
-  base03 = "#828286",
-  base04 = "#a1a2a6",
-  base05 = "#eaeaef",
-  base06 = "#f4f4f7",
-  base07 = "#ffffff",
-  base08 = "#ef5d67",
-  base09 = "#f3915d",
-  base0A = "#f7c553",
-  base0B = "#8edb73",
-  base0C = "#7dd8d3",
-  base0D = "#ffffff",
-  base0E = "#e29ef3",
-  base0F = "#a4464d",
+  base00 = "#090e13",
+  base01 = "#101821",
+  base02 = "#393b44",
+  base03 = "#676c6d",
+  base04 = "#838888",
+  base05 = "#c5c9c7",
+  base06 = "#b4b8b6",
+  base07 = "#a4a7a4",
+  base08 = "#c4746e",
+  base09 = "#c4937c",
+  base0A = "#c4b28a",
+  base0B = "#8a9a7b",
+  base0C = "#8ea4a2",
+  base0D = "#8ba4b0",
+  base0E = "#a292a3",
+  base0F = "#83504e",
 }
 
 local hl = function(group, opts) vim.api.nvim_set_hl(0, group, opts) end
@@ -197,19 +197,19 @@ hl("MiniStatuslineModeNormal", { fg = c.base00, bg = c.base0D, bold=true })
 hl("MiniStatuslineModeInsert", { fg = c.base00, bg = c.base0B, bold=true })
 hl("MiniStatuslineModeVisual", { fg = c.base00, bg = c.base0E, bold=true })
 
-vim.g.terminal_color_0 = "#2b2d31"
-vim.g.terminal_color_1 = "#ef5d67"
-vim.g.terminal_color_2 = "#8edb73"
-vim.g.terminal_color_3 = "#f7c553"
-vim.g.terminal_color_4 = "#7ca5ff"
-vim.g.terminal_color_5 = "#e29ef3"
-vim.g.terminal_color_6 = "#7dd8d3"
-vim.g.terminal_color_7 = "#f8f8fa"
-vim.g.terminal_color_8 = "#505258"
-vim.g.terminal_color_9 = "#ff7680"
-vim.g.terminal_color_10 = "#a2ee8b"
-vim.g.terminal_color_11 = "#ffd86f"
-vim.g.terminal_color_12 = "#97b6ff"
-vim.g.terminal_color_13 = "#efb5f9"
-vim.g.terminal_color_14 = "#94e8e3"
-vim.g.terminal_color_15 = "#ffffff"
+vim.g.terminal_color_0 = "#090e13"
+vim.g.terminal_color_1 = "#c4746e"
+vim.g.terminal_color_2 = "#8a9a7b"
+vim.g.terminal_color_3 = "#c4b28a"
+vim.g.terminal_color_4 = "#8ba4b0"
+vim.g.terminal_color_5 = "#a292a3"
+vim.g.terminal_color_6 = "#8ea4a2"
+vim.g.terminal_color_7 = "#c8c093"
+vim.g.terminal_color_8 = "#393b44"
+vim.g.terminal_color_9 = "#e46876"
+vim.g.terminal_color_10 = "#87a987"
+vim.g.terminal_color_11 = "#e6c384"
+vim.g.terminal_color_12 = "#7fb4ca"
+vim.g.terminal_color_13 = "#938aa9"
+vim.g.terminal_color_14 = "#7aa89f"
+vim.g.terminal_color_15 = "#a4a7a4"

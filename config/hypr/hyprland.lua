@@ -231,6 +231,12 @@ hl.window_rule({
 	float = true,
 })
 hl.window_rule({ match = { class = "^(zoom)$" }, float = true })
+-- WoW fordert beim Start nur "maximieren" an; Titel noetig, weil Battle.net dieselbe Klasse hat
+hl.window_rule({
+	match = { class = "^steam_app_[0-9]+$", title = "^World of Warcraft$" },
+	fullscreen = true,
+	suppress_event = "maximize",
+})
 hl.window_rule({ match = { class = "^(themectl\\.picker)$" }, float = true })
 hl.layer_rule({ match = { namespace = "^(quickshell)$" }, no_anim = true })
 hl.layer_rule({ match = { namespace = "^dms:.*" }, no_anim = true })
