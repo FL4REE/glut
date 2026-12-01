@@ -81,11 +81,13 @@ git diff --cached --quiet -- "${repo_paths[@]}" && exit 0
 
 # Geheimnis-Sperre: verdaechtige Zeilen in den neuen Aenderungen
 secret_re='(sk-ant-[A-Za-z0-9_-]{10,}|gh[pousr]_[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY|(api[_-]?key|apikey|token|secret|passw(or)?d)["'"'"']?[[:space:]]*[:=][[:space:]]*["'"'"'][A-Za-z0-9_./+=-]{16,})'
-if hits=$(git diff --cached -U0 -- "${repo_paths[@]}" | grep -E '^\+' | grep -iE "$secret_re"); then
+if hits=$(git diff --cached -U0 -- "${repo_paths[@]}" |
+    awk '/^\+\+\+ /{f=substr($0,7);next} /^\+/{print f "\t" substr($0,2)}' | grep -iE "$secret_re"); then
   git reset -q -- "${repo_paths[@]}"
-  echo "Moegliches Geheimnis gefunden, nichts committet:" >&2
-  sed 's/^/  /' <<<"$hits" | cut -c1-120 >&2
-  notify "Moegliches Geheimnis in den Configs gefunden, nichts committet. confsync im Terminal pruefen."
+  # nur Datei und Schluesselwort zeigen: die Ausgabe landet im Journal
+  found=$(awk -F'\t' '{match(tolower($2),/api[_-]?key|token|secret|passw|sk-ant|gh[pousr]_|akia|private key/); print $1 " (" substr($2,RSTART,RLENGTH) ")"}' <<<"$hits" | sort -u)
+  printf 'Moegliches Geheimnis gefunden, nichts committet:\n%s\n' "$found" >&2
+  notify "Moegliches Geheimnis, nichts committet: $found"
   exit 1
 fi
 

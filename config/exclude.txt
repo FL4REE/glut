@@ -24,3 +24,6 @@ wallpaper.*
 
 # von fensterleisten erzeugt (Theme-Farben), wird auf jedem Rechner neu geschrieben
 glut-titlebars.lua
+
+# DMS speichert hier API-Keys von Plugins im Klartext
+plugin_settings.json
