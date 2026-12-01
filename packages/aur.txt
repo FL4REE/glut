@@ -19,3 +19,6 @@ kepubify-bin
 linux-wallpaperengine-git
 spotifast-bin
 zapfast-bin
+nerdfetch
+widemelon-bin
+wowup-cf-bin
