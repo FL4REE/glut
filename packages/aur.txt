@@ -22,3 +22,4 @@ zapfast-bin
 nerdfetch
 widemelon-bin
 wowup-cf-bin
+exodus
