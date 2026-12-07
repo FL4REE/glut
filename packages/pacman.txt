@@ -228,3 +228,5 @@ vulkan-icd-loader
 xdotool
 xorg-xhost
 yt-dlp
+android-tools
+jdk17-openjdk
