@@ -169,7 +169,7 @@
     {
       "id": "leftDock",
       "name": "App Dock",
-      "enabled": true,
+      "enabled": false,
       "position": 2,
       "screenPreferences": [
         "all"
@@ -390,7 +390,7 @@
     {
       "id": "dock",
       "name": "Dock",
-      "enabled": false,
+      "enabled": true,
       "screenPreferences": [
         "all"
       ],
