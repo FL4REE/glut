@@ -1,0 +1,32 @@
+{
+  "name": "segelboote",
+  "version": 1,
+  "mode": "dark",
+  "palette": {
+    "colors": [
+      "#030318",
+      "#93773b",
+      "#96833d",
+      "#847f29",
+      "#7f94c7",
+      "#6b74aa",
+      "#afc9fc",
+      "#d1d9cc",
+      "#67686e",
+      "#ba9c4b",
+      "#bda949",
+      "#a8a52b",
+      "#a2b8f9",
+      "#8e96db",
+      "#b1d3ff",
+      "#d4ecc2"
+    ],
+    "background": "#030318",
+    "foreground": "#d1d9cc",
+    "accent": "#7f94c7",
+    "cursor": "#d1d9cc",
+    "selection": "#67686e"
+  },
+  "wallpaper": "wallpaper.jpeg",
+  "source": "manuell"
+}

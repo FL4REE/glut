@@ -1,0 +1,32 @@
+{
+  "name": "vulkanausbruch",
+  "version": 1,
+  "mode": "dark",
+  "palette": {
+    "colors": [
+      "#07050a",
+      "#c18165",
+      "#ecb46d",
+      "#ffdc8e",
+      "#b0636d",
+      "#eb8a7e",
+      "#ffd05f",
+      "#ebc441",
+      "#6b686e",
+      "#e2916e",
+      "#ffc665",
+      "#ffda74",
+      "#d0717e",
+      "#ff9688",
+      "#ffe54f",
+      "#fef2ec"
+    ],
+    "background": "#07050a",
+    "foreground": "#ebc441",
+    "accent": "#b0636d",
+    "cursor": "#ebc441",
+    "selection": "#6b686e"
+  },
+  "wallpaper": "wallpaper.jpeg",
+  "source": "manuell"
+}

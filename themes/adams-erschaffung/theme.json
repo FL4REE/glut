@@ -1,0 +1,32 @@
+{
+  "name": "adams-erschaffung",
+  "version": 1,
+  "mode": "dark",
+  "palette": {
+    "colors": [
+      "#140002",
+      "#a86b66",
+      "#92b470",
+      "#8c8a4e",
+      "#93a6db",
+      "#d9979c",
+      "#67854b",
+      "#efedeb",
+      "#6f6767",
+      "#d38d86",
+      "#b2dc81",
+      "#b1b15f",
+      "#b5c8ff",
+      "#ffb6bc",
+      "#87ac5d",
+      "#fee7cc"
+    ],
+    "background": "#140002",
+    "foreground": "#efedeb",
+    "accent": "#93a6db",
+    "cursor": "#efedeb",
+    "selection": "#6f6767"
+  },
+  "wallpaper": "wallpaper.png",
+  "source": "manuell"
+}

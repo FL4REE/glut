@@ -1,7 +1,7 @@
 {
   "currentThemeName": "custom",
   "currentThemeCategory": "registry",
-  "customThemeFile": "/home/erik/.config/dms/themes/ts-miasma/theme.json",
+  "customThemeFile": "/home/erik/.config/dms/themes/ts-nebelburg/theme.json",
   "hyprlandLayoutGapsOverride": 4,
   "hyprlandLayoutGapsOutOverride": 14,
   "firstDayOfWeek": 1,
@@ -169,7 +169,7 @@
     {
       "id": "leftDock",
       "name": "App Dock",
-      "enabled": false,
+      "enabled": true,
       "position": 2,
       "screenPreferences": [
         "all"
@@ -390,7 +390,7 @@
     {
       "id": "dock",
       "name": "Dock",
-      "enabled": true,
+      "enabled": false,
       "screenPreferences": [
         "all"
       ],

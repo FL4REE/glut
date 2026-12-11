@@ -1,0 +1,32 @@
+{
+  "name": "tomate",
+  "version": 1,
+  "mode": "dark",
+  "palette": {
+    "colors": [
+      "#140000",
+      "#d84d3c",
+      "#6a7f15",
+      "#788100",
+      "#479be9",
+      "#c95a57",
+      "#4677ca",
+      "#e7e2cc",
+      "#6f6766",
+      "#ff6d55",
+      "#8ba600",
+      "#9aa800",
+      "#67bfff",
+      "#f97a75",
+      "#6799ff",
+      "#f7edb4"
+    ],
+    "background": "#140000",
+    "foreground": "#e7e2cc",
+    "accent": "#479be9",
+    "cursor": "#e7e2cc",
+    "selection": "#6f6766"
+  },
+  "wallpaper": "wallpaper.png",
+  "source": "manuell"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "bergsee",
+  "version": 1,
+  "mode": "dark",
+  "palette": {
+    "colors": [
+      "#050404",
+      "#a68f69",
+      "#c4c48d",
+      "#fbf1ae",
+      "#688762",
+      "#cd9f74",
+      "#cce19d",
+      "#dda673",
+      "#6b6464",
+      "#c1a473",
+      "#dcdb93",
+      "#fff5a0",
+      "#789f70",
+      "#ecb17a",
+      "#e0fba5",
+      "#f8f5ea"
+    ],
+    "background": "#050404",
+    "foreground": "#dda673",
+    "accent": "#688762",
+    "cursor": "#dda673",
+    "selection": "#6b6464"
+  },
+  "wallpaper": "wallpaper.jpeg",
+  "source": "manuell"
+}

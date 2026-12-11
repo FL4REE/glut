@@ -1,0 +1,32 @@
+{
+  "name": "mondschein-themse",
+  "version": 1,
+  "mode": "dark",
+  "palette": {
+    "colors": [
+      "#0a0704",
+      "#a89552",
+      "#b7ce7c",
+      "#f0fc93",
+      "#4b9265",
+      "#d6a24c",
+      "#b0ef90",
+      "#d9efb0",
+      "#615d58",
+      "#c3aa54",
+      "#cbe87a",
+      "#f0fe76",
+      "#51ab73",
+      "#f7b43d",
+      "#bcff94",
+      "#f4f7eb"
+    ],
+    "background": "#0a0704",
+    "foreground": "#d9efb0",
+    "accent": "#4b9265",
+    "cursor": "#d9efb0",
+    "selection": "#615d58"
+  },
+  "wallpaper": "wallpaper.jpg",
+  "source": "manuell"
+}

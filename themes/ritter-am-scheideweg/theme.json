@@ -1,0 +1,32 @@
+{
+  "name": "ritter-am-scheideweg",
+  "version": 1,
+  "mode": "dark",
+  "palette": {
+    "colors": [
+      "#070707",
+      "#b1905b",
+      "#cac77a",
+      "#fff495",
+      "#648d58",
+      "#dd9c61",
+      "#cee785",
+      "#f8f3e0",
+      "#5f5d57",
+      "#cea460",
+      "#e3df77",
+      "#fff479",
+      "#72a564",
+      "#ffad5f",
+      "#e2ff85",
+      "#f8f5ea"
+    ],
+    "background": "#070707",
+    "foreground": "#f8f3e0",
+    "accent": "#648d58",
+    "cursor": "#f8f3e0",
+    "selection": "#5f5d57"
+  },
+  "wallpaper": "wallpaper.jpg",
+  "source": "manuell"
+}

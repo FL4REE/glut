@@ -1,0 +1,32 @@
+{
+  "name": "rotfuchs",
+  "version": 1,
+  "mode": "dark",
+  "palette": {
+    "colors": [
+      "#140300",
+      "#bb8b58",
+      "#d9c26c",
+      "#ffed86",
+      "#b46956",
+      "#e89564",
+      "#e2e16c",
+      "#e4cda0",
+      "#645d5a",
+      "#da9d5c",
+      "#f7d862",
+      "#ffeb62",
+      "#d47861",
+      "#ffa362",
+      "#fbfa62",
+      "#fbf4ea"
+    ],
+    "background": "#140300",
+    "foreground": "#e4cda0",
+    "accent": "#b46956",
+    "cursor": "#e4cda0",
+    "selection": "#645d5a"
+  },
+  "wallpaper": "wallpaper.jpg",
+  "source": "manuell"
+}
