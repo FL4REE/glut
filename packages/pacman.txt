@@ -230,3 +230,7 @@ xorg-xhost
 yt-dlp
 android-tools
 jdk17-openjdk
+frei0r-plugins
+gdb
+gdb-common
+ggml
