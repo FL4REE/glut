@@ -234,3 +234,4 @@ frei0r-plugins
 gdb
 gdb-common
 ggml
+dux-qt-runtime
