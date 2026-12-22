@@ -169,7 +169,7 @@
     {
       "id": "leftDock",
       "name": "App Dock",
-      "enabled": false,
+      "enabled": true,
       "position": 2,
       "screenPreferences": [
         "all"
@@ -390,13 +390,13 @@
     {
       "id": "dock",
       "name": "Dock",
-      "enabled": true,
+      "enabled": false,
       "screenPreferences": [
         "all"
       ],
       "showOnLastDisplay": true,
       "position": 1,
-      "mode": "compact",
+      "mode": "dock",
       "middleClickAction": "close",
       "taskbarAlign": "center",
       "widgetExpansion": "popout",

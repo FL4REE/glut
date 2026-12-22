@@ -1,0 +1,19 @@
+{
+  "apps": [
+    {
+      "id": "com.anthropic.Claude",
+      "shortcuts": [
+        {
+          "id": "CF965BAF6FEBAF74803669AAA79ECD6B-Ctrl+Alt+Space",
+          "description": "Claude shortcut: Ctrl+Alt+Space",
+          "triggers": [
+            "Ctrl+Alt+space"
+          ],
+          "preferred": [
+            "Ctrl+Alt+space"
+          ]
+        }
+      ]
+    }
+  ]
+}
