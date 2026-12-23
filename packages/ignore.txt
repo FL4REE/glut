@@ -17,3 +17,22 @@ paru
 
 # GPU-Backend fuer whisper.cpp (Nvidia); auf anderer Hardware laeuft diktat auf der CPU
 ggml-cuda
+
+# Plasma als Zweitdesktop, nur auf diesem Rechner
+bluedevil
+breeze
+dolphin
+extra-cmake-modules
+kscreen
+kvantum
+kwin
+plasma-activities-stats
+plasma-desktop
+plasma-integration
+plasma-nm
+plasma-pa
+plasma-workspace
+polkit-kde-agent
+powerdevil
+spectacle
+xdg-desktop-portal-kde

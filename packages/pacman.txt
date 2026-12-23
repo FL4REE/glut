@@ -236,3 +236,4 @@ gdb-common
 ggml
 dux-qt-runtime
 protontricks
+konsole
