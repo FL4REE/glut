@@ -237,3 +237,5 @@ ggml
 dux-qt-runtime
 protontricks
 konsole
+blender
+godot
