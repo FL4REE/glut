@@ -25,3 +25,4 @@ wowup-cf-bin
 exodus
 iptvnator-bin
 nimbra-bin
+cutefish-meta
